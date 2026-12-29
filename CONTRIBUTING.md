@@ -6,8 +6,8 @@
 
 ## ⛔【NOSTEPANYMORE】先读这个：后端锁（BACKEND LOCK）
 
-**后端 = 物理步 / 时间基 / 状态提交所在的代码**（`Source/PioneerFramework/Base/**`、`Components/**`、
-`Combat/**`、`Launch/**`、`GroundAssembly/**`、`Landing/**`、`Celestial/Adapters/Physics/**`、`1.7/Assemblies/**`）。
+**后端 = 物理步 / 时间基 / 状态提交所在的代码**（`Source/PioneerFramework/PhysicsEngine/**`、`Gameplay/Combat/**`、
+`Gameplay/Launch/**`、`Gameplay/Landing/**`、`Gameplay/GroundAssembly/**`、`World/Celestial/Adapters/Physics/**`、`1.7/Assemblies/**`）。
 
 - 未经 `Source/PioneerFramework/DesignNotes/后端变更授权-*.md` 明确授权，**后端代码一个字节都不许动**；
 - 改后端必须带**证据 + 判据 + 回退路径**；
@@ -114,8 +114,8 @@ Thank you for contributing to PioneerFrameworkLite (PFL).
 
 ## ⛔【NOSTEPANYMORE】Read This First: Backend Lock (BACKEND LOCK)
 
-**Backend = code where physics step / timebase / state commit reside** (`Source/PioneerFramework/Base/**`, `Components/**`,
-`Combat/**`, `Launch/**`, `GroundAssembly/**`, `Landing/**`, `Celestial/Adapters/Physics/**`, `1.7/Assemblies/**`).
+**Backend = code where physics step / timebase / state commit reside** (`Source/PioneerFramework/PhysicsEngine/**`, `Gameplay/Combat/**`,
+`Gameplay/Launch/**`, `Gameplay/Landing/**`, `Gameplay/GroundAssembly/**`, `World/Celestial/Adapters/Physics/**`, `1.7/Assemblies/**`).
 
 - Without explicit authorization in `Source/PioneerFramework/DesignNotes/后端变更授权-*.md`, **not a single byte of backend code may be touched**;
 - Changing the backend must include **Evidence + Criteria + Rollback path**;

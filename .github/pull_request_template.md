@@ -5,8 +5,8 @@
 ## ⛔【NOSTEPANYMORE】后端锁自检
 
 后端 = **物理步 / 时间基 / 状态提交**所在的代码：
-`Source/PioneerFramework/{Base,Components,Combat,Launch,GroundAssembly,Landing}/**`、
-`Celestial/Adapters/Physics/**`、`1.7/Assemblies/**`。
+`Source/PioneerFramework/PhysicsEngine/**`、`Gameplay/{Combat,Launch,Landing,GroundAssembly}/**`、
+`World/Celestial/Adapters/Physics/**`、`1.7/Assemblies/**`。
 
 - [ ] 本 PR **没有**修改任何后端文件（改了就勾下面这条）
 - [ ] 本 PR 修改了后端，且已附 `Source/PioneerFramework/DesignNotes/后端变更授权-<日期>-<主题>.md`
@@ -37,8 +37,8 @@
 ## ⛔【NOSTEPANYMORE】Backend Lock Self-Check
 
 Backend = code where **physics step / timebase / state commit** reside:
-`Source/PioneerFramework/{Base,Components,Combat,Launch,GroundAssembly,Landing}/**`,
-`Celestial/Adapters/Physics/**`, `1.7/Assemblies/**`.
+`Source/PioneerFramework/PhysicsEngine/**`, `Gameplay/{Combat,Launch,Landing,GroundAssembly}/**`,
+`World/Celestial/Adapters/Physics/**`, `1.7/Assemblies/**`.
 
 - [ ] This PR does **not** modify any backend files (if it does, check the box below)
 - [ ] This PR modifies the backend and includes `Source/PioneerFramework/DesignNotes/后端变更授权-<date>-<topic>.md`

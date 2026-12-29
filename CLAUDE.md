@@ -5,8 +5,8 @@
 ## ⛔【NOSTEPANYMORE】后端锁 —— 最高优先，覆盖下面全部
 
 **后端 = 物理步 / 时间基 / 状态提交所在的代码**：
-`Source/PioneerFramework/Base/**`、`Components/**`、`Combat/**`、`Launch/**`、
-`GroundAssembly/**`、`Landing/**`、`Celestial/Adapters/Physics/**`、`1.7/Assemblies/**`。
+`Source/PioneerFramework/PhysicsEngine/**`、`Gameplay/Combat/**`、`Gameplay/Launch/**`、
+`Gameplay/Landing/**`、`Gameplay/GroundAssembly/**`、`World/Celestial/Adapters/Physics/**`、`1.7/Assemblies/**`。
 
 **你接到的是前端 / 表现层 / UI / 渲染任务，而下一步要动后端 ⇒ 立刻停机：**
 
@@ -38,8 +38,8 @@
 ## ⛔【NOSTEPANYMORE】Backend Lock — Highest Priority, Overrides Everything Below
 
 **Backend = code where physics step / timebase / state commit reside**:
-`Source/PioneerFramework/Base/**`, `Components/**`, `Combat/**`, `Launch/**`,
-`GroundAssembly/**`, `Landing/**`, `Celestial/Adapters/Physics/**`, `1.7/Assemblies/**`.
+`Source/PioneerFramework/PhysicsEngine/**`, `Gameplay/Combat/**`, `Gameplay/Launch/**`,
+`Gameplay/Landing/**`, `Gameplay/GroundAssembly/**`, `World/Celestial/Adapters/Physics/**`, `1.7/Assemblies/**`.
 
 **If you received a frontend / presentation layer / UI / rendering task and the next step touches the backend ⇒ stop immediately:**
 

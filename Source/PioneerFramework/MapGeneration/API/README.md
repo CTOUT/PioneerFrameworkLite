@@ -2,7 +2,7 @@
 
 # 本地地图生成 API
 
-适用于 RimWorld 1.7 和 PFL 框架存档 v4。公开类型位于 `PioneerFramework.MapGeneration`，独立 Mod 可引用 PFL 程序集。天体、地表请求与地图地址见 [通用天体 API](../../Celestial/API/README.md)。
+适用于 RimWorld 1.7 和 PFL 框架存档 v4。公开类型位于 `PioneerFramework.MapGeneration`，独立 Mod 可引用 PFL 程序集。天体、地表请求与地图地址见 [通用天体 API](../../World/Celestial/API/README.md)。
 
 ## 地图来源和配方组合
 
@@ -110,7 +110,7 @@ PFL 先确认地块属于就绪的天体地表，且该实例具备唯一有效�
 
 # Local Map Generation API
 
-Applies to RimWorld 1.7 and PFL framework save format v4. Public types reside in `PioneerFramework.MapGeneration`; standalone mods can reference the PFL assembly. For celestial bodies, surface requests, and map addresses, see [General Celestial API](../../Celestial/API/README.md).
+Applies to RimWorld 1.7 and PFL framework save format v4. Public types reside in `PioneerFramework.MapGeneration`; standalone mods can reference the PFL assembly. For celestial bodies, surface requests, and map addresses, see [General Celestial API](../../World/Celestial/API/README.md).
 
 ## Map Sources and Recipe Composition
 

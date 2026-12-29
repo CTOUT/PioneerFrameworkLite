@@ -264,7 +264,7 @@ sqrt 牛顿迭代/查表（`sqrtsd` 已指令级）、查表/多项式近似用�
 
 ## 5. Morton 文档审阅结论（2026-08-06）
 
-审阅对象：`已弃置/morton_extreme_optimization.md`、`已弃置/morton_hit_detection (1).md`、`已弃置/multi_projectile_optimization.md`（2026-08-06 移入已弃置）。
+审阅对象：`已弃置/morton_extreme_optimization.md`、`已弃置/morton_hit_detection.md`、`已弃置/multi_projectile_optimization.md`（2026-08-06 移入已弃置）。
 
 **来源疑点**：`multi_projectile_optimization.md` 代码引用路径全是 `d:/Games/PF/PioneerFramework-master/...`（非当前项目）；文件名带 `(1)`；`morton_extreme_optimization.md` 是 Python 示意 + 营销式措辞。判定为**外部参考/AI 生成设计稿**，行号大概率对不上当前代码。
 
@@ -570,7 +570,7 @@ Newton iteration / lookup tables for `sqrt` (`sqrtsd` is already instruction-lev
 
 ## 5. Morton Document Review Conclusions (2026-08-06)
 
-Reviewed: `已弃置/morton_extreme_optimization.md`, `已弃置/morton_hit_detection (1).md`, `已弃置/multi_projectile_optimization.md` (moved to deprecated on 2026-08-06).
+Reviewed: `已弃置/morton_extreme_optimization.md`, `已弃置/morton_hit_detection.md`, `已弃置/multi_projectile_optimization.md` (moved to deprecated on 2026-08-06).
 
 **Source doubts**: Code paths in `multi_projectile_optimization.md` all point to `d:/Games/PF/PioneerFramework-master/...` (not this project); filename has `(1)`; `morton_extreme_optimization.md` has Python pseudocode + marketing phrasing. Classified as **external reference / AI-generated design drafts**; line numbers likely don't match current code.
 

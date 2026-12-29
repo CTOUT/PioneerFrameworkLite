@@ -19,6 +19,7 @@ dotnet run --project Source/TopologyLab -c Release                 # 完整（�
 ... 追加 batchmax 5       # 限定批量等价测试的最大批量
 ... 追加 bench            # 只跑性能基准
 ... 追加 dumpbox          # 只跑 5×5 方框诊断（打印背景归属）
+```
 
 退出码：任何判据失败返回 1，可直接进 CI。
 

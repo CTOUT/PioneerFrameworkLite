@@ -105,7 +105,7 @@ Pocket Map（= 船）
 
 ## 5.1 精确炮击（2026-08-29 新增）
 
-参考 [SOS2but2D CompTargetDesignator.cs](../SOS2but2D/ShipTurret/CompTargetDesignator.cs)（`preciseTargetCell` + `Find.Targeter.BeginTargeting` 选格）。
+参考 `SOS2but2D CompTargetDesignator.cs`（`preciseTargetCell` + `Find.Targeter.BeginTargeting` 选格）。
 
 - **语义**：定位机 Gizmo「设置精确炮击点」→ 锁定目标敌舰（有 Map 者）并跳转其地图 → 点选一格 → 瞄准目标从「船心」偏移到「该格对应的世界点」（格 → 船体局部米 y=0 → `MapCoordMapper.LocalToWorld` 含目标姿态旋转，随船运动/旋转保持）。
 - **实现**：`CompMapDesignator` 新增 `preciseStrikeGroupId` + `preciseStrikeCell`（Scribe 落盘）；`GetAimTargetPosition` 统一被 `FireVolley` / `UpdateMountRotations` 使用；目标失效自动清除；`DebugSetPreciseStrike` 调试辅助。
@@ -247,7 +247,7 @@ Impact point (explosion): always y = 0
 
 ## 5.1 Precision Strike (Added 2026-08-29)
 
-Reference [SOS2but2D CompTargetDesignator.cs](../SOS2but2D/ShipTurret/CompTargetDesignator.cs) (`preciseStrikeCell` + `Find.Targeter.BeginTargeting` cell selection).
+Reference `SOS2but2D CompTargetDesignator.cs` (`preciseStrikeCell` + `Find.Targeter.BeginTargeting` cell selection).
 
 - **Semantics**: Designator Gizmo "设置精确炮击点" → lock target hostile ship (with Map) and jump to its map → click a cell → aim target offsets from "ship center" to "world point corresponding to that cell" (cell → ship local meters y=0 → `MapCoordMapper.LocalToWorld` including target attitude rotation, maintained as ship moves/rotates).
 - **Implementation**: `CompMapDesignator` adds `preciseStrikeGroupId` + `preciseStrikeCell` (Scribe persisted); `GetAimTargetPosition` used uniformly by `FireVolley` / `UpdateMountRotations`; auto-clears if target invalid; `DebugSetPreciseStrike` debug helper.

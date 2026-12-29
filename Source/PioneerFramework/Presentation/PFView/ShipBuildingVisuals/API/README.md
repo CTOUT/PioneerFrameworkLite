@@ -4,7 +4,7 @@
 
 在舰船地图上建成炮塔、主动雷达或传感器阵列后，拉近 PFView 即可看到对应模型。通过 PFView 工具栏的显示菜单可以切换「舰船建筑模型」。炮塔读取船体系的水平转向，主动雷达的扫描条读取编队当前波束，相同编队的雷达共用该波束。
 
-扩展方通过 `ThingDef.modExtensions` 添加 `PioneerFramework.PFView.ShipBuildingVisuals.ShipBuildingVisualExtension`，再在其 `mounts` 列表里引用一个 `ShipBuildingVisualDef`。一栋建筑可以拥有多个不同 `id` 的挂载。可以从 [扩展示例](../../../../../Examples/ShipBuildingVisualSample/README.md) 复制完整 XML 和 C# 片段。
+扩展方通过 `ThingDef.modExtensions` 添加 `PioneerFramework.PFView.ShipBuildingVisuals.ShipBuildingVisualExtension`，再在其 `mounts` 列表里引用一个 `ShipBuildingVisualDef`。一栋建筑可以拥有多个不同 `id` 的挂载。可以从 [扩展示例](../../../../../../Examples/ShipBuildingVisualSample/README.md) 复制完整 XML 和 C# 片段。
 
 | 挂载字段 | 含义 |
 | --- | --- |
@@ -47,7 +47,7 @@
 
 After building a turret, active radar, or sensor array on a ship map, zoom in on PFView to see the corresponding model. Toggle "Ship Building Models" (`舰船建筑模型`) from the Display menu on the PFView toolbar. Turrets read horizontal rotation in the ship frame; active radar sweep bars read the formation's current beam, and radars in the same formation share that beam.
 
-Extension authors add `PioneerFramework.PFView.ShipBuildingVisuals.ShipBuildingVisualExtension` via `ThingDef.modExtensions`, then reference a `ShipBuildingVisualDef` in its `mounts` list. A building can have multiple mounts with distinct `id` values. Complete XML and C# snippets can be copied from the [extension sample](../../../../../Examples/ShipBuildingVisualSample/README.md).
+Extension authors add `PioneerFramework.PFView.ShipBuildingVisuals.ShipBuildingVisualExtension` via `ThingDef.modExtensions`, then reference a `ShipBuildingVisualDef` in its `mounts` list. A building can have multiple mounts with distinct `id` values. Complete XML and C# snippets can be copied from the [extension sample](../../../../../../Examples/ShipBuildingVisualSample/README.md).
 
 | Mount Field | Meaning |
 | --- | --- |

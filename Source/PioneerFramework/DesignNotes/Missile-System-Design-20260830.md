@@ -228,7 +228,7 @@ AutonomousVehicleManager（GameComp，唯一管理器：弹群 + 成员全生命
 ## 6. 发射链路（FireWeapon Missile 分支）
 
 - 发射器 = 现有 `CompMapTurret` 挂 `weaponType=Missile` 的 `WeaponDef`，齐射复用 `FireVolley`——一次齐射 `missileCount` 枚 = 一个弹群，规模由 Def 控制。
-- `CombatManager.FireWeapon` 新增 `WeaponType.Missile` 分支（现只有 Ray/Projectile 分支，[FireWeapon](../Combat/CombatManager.cs)）：
+- `CombatManager.FireWeapon` 新增 `WeaponType.Missile` 分支（现只有 Ray/Projectile 分支，[FireWeapon](../Gameplay/Combat/CombatManager.cs)）：
   - 出膛点 = `spawnPos`（炮口），**出生点 = 出膛点沿出膛方向外推到母船 AABB 外**（发射器侧计算，避开与母船初始重叠）；初速 = 母船 `groupVelocity` + 朝目标 × `missileSpeed`。
   - 创建弹群 group + **1 个领弹实体**（`linkedMapId=-1`，`HasMap=false`，`PropulsionData` 满罐注入），N 为逻辑计数（§5.1）；发射成本 = 扣 `WeaponInstance.ammo`（§0.2，燃料链后置）。
   - 默认携带 Mission = `Attack(定位机当前索敌目标)`（fire-and-forget 基线）或 Standby（玩家选择）→ 注册 AutonomousVehicleManager。
@@ -710,7 +710,7 @@ Salvo of N (same turret, same muzzle vel, same guidance → near-collinear traje
 ## 6. Launch Chain (FireWeapon Missile Branch)
 
 - Launcher = existing `CompMapTurret` with `weaponType=Missile` `WeaponDef`, salvo reuses `FireVolley` — one salvo of `missileCount` = one volley group, size controlled by Def.
-- `CombatManager.FireWeapon` adds `WeaponType.Missile` branch (currently only Ray/Projectile, [FireWeapon](../Combat/CombatManager.cs)):
+- `CombatManager.FireWeapon` adds `WeaponType.Missile` branch (currently only Ray/Projectile, [FireWeapon](../Gameplay/Combat/CombatManager.cs)):
   - Muzzle = `spawnPos`, **spawn = muzzle extended outward along exit dir beyond mothership AABB** (computed by launcher to avoid initial overlap); initial vel = mothership `groupVelocity` + toward target × `missileSpeed`.
   - Create volley group + **1 lead entity** (`linkedMapId=-1`, `HasMap=false`, `PropulsionData` filled full), N logical (§5.1); launch cost deducts `WeaponInstance.ammo` (§0.2, fuel chain deferred).
   - Default Mission = `Attack(current designator target)` (fire-and-forget baseline) or Standby (player choice) → register in AutonomousVehicleManager.

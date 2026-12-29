@@ -138,7 +138,7 @@ var composed = CelestialBodyTemplate.Create(template.DefinitionId, template.Labe
 | diversity.soils / animals | 空列表；typed TerrainDef / PawnKindDef+weight | 非水非岩有限肥力土壤 / 原生Animal种族候选 |
 | diversity.weather / conditions / incidents | 空列表；typed WeatherDef / GameConditionDef / IncidentDef+weight | 原生天气与事件候选；条件事件、海岸事件的原生适用性仍检查；无适用项保留原生回退规则 |
 
-本地地图配方和初始输入投影见 [本地地图生成 API](../../MapGeneration/API/README.md)。各候选列表的 ID 唯一、默认weight=1，权重(0,1e6]，覆盖`diversity.GROUP.DEFNAME.weight`；空列表保留原生候选。共同字段来自同一冻结实例与tile上下文，不按共享Def或tile号共用状态。不新增资源、植物、动物或事件Def。
+本地地图配方和初始输入投影见 [本地地图生成 API](../../../MapGeneration/API/README.md)。各候选列表的 ID 唯一、默认weight=1，权重(0,1e6]，覆盖`diversity.GROUP.DEFNAME.weight`；空列表保留原生候选。共同字段来自同一冻结实例与tile上下文，不按共享Def或tile号共用状态。不新增资源、植物、动物或事件Def。
 
 外观 profile 的 `visualVersion=2` 与 `appearance` 必须成对。v1和原11参数公开构造函数保留。每个视觉组件独立以 `appearance.FIELD` 覆盖数字，列表位于profile的appearance.parameters；style是typed枚举。
 
@@ -319,7 +319,7 @@ The existing `PF_AtmosphereRegulator` uses native power/flick/breakdown and asym
 | `diversity.soils` / `animals` | empty list; typed `TerrainDef` / `PawnKindDef`+weight | Non-water, non-rock finite-fertility soil / native Animal race candidates |
 | `diversity.weather` / `conditions` / `incidents` | empty list; typed `WeatherDef` / `GameConditionDef` / `IncidentDef`+weight | Native weather and incident candidates; native eligibility checks for conditional/coastal events still run; empty eligibility keeps vanilla fallback rules |
 
-See [Local Map Generation API](../../MapGeneration/API/README.md) for local map recipes and initial-input projection. Candidate lists require unique IDs, default `weight=1`, weight in `(0,1e6]`, and override path `diversity.GROUP.DEFNAME.weight`; empty lists keep native candidates. Shared fields come from the same frozen instance and tile context, never from shared Defs or tile-index state. No new resource, plant, animal, or incident Defs are added.
+See [Local Map Generation API](../../../MapGeneration/API/README.md) for local map recipes and initial-input projection. Candidate lists require unique IDs, default `weight=1`, weight in `(0,1e6]`, and override path `diversity.GROUP.DEFNAME.weight`; empty lists keep native candidates. Shared fields come from the same frozen instance and tile context, never from shared Defs or tile-index state. No new resource, plant, animal, or incident Defs are added.
 
 For appearance profiles, `visualVersion=2` and `appearance` must be paired. v1 and the original 11-parameter public constructor are preserved. Each visual component independently overrides numbers via `appearance.FIELD`, with its list at `appearance.parameters`; `style` is a typed enum.
 

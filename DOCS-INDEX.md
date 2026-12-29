@@ -9,10 +9,10 @@
 
 | 旧路径（Legacy Chinese Path） | 新路径（English Path） |
 | --- | --- |
-| `PF完整版备料/Source/PioneerFramework/DesignNotes/已弃置/` | `PF-FullEdition-Staging/Source/PioneerFramework/DesignNotes/Deprecated/` |
-| `PF完整版备料/` | `PF-FullEdition-Staging/` |
-| `1.6时代MD文档/` | `Docs-1.6/` |
-| `1.7时代MD文档/` | `Docs-1.7/` |
+| `PF完整版备料/Source/PioneerFramework/DesignNotes/已弃置/` | `archive/pf-full-edition-staging` (git tag) |
+| `PF完整版备料/` | `archive/pf-full-edition-staging` (git tag; removed from working tree) |
+| `1.6时代MD文档/` | `docs/archive/1.6/` |
+| `1.7时代MD文档/` | `docs/guides/` |
 | `Source/PioneerFramework/DesignNotes/完整版归档_我们这是lite所以一般不用看/` | `Source/PioneerFramework/DesignNotes/FullEditionArchive/` |
 | `Source/PioneerFramework/DesignNotes/已弃置/` | `Source/PioneerFramework/DesignNotes/Deprecated/` |
 | `Source/已弃置/` | `Source/Deprecated/` |
@@ -21,26 +21,26 @@
 
 | 旧路径（Legacy Chinese Path） | 新路径（English Path） |
 | --- | --- |
-| `1.7迁移计划-20261013.md` | [1.7-Migration-Plan-20261013.md](1.7-Migration-Plan-20261013.md) |
-| `数学核心NET10优化计划-20261013.md` | [MathCore-NET10-Optimization-Plan-20261013.md](MathCore-NET10-Optimization-Plan-20261013.md) |
-| `项目现代化总纲-20261013.md` | [Project-Modernization-MasterPlan-20261013.md](Project-Modernization-MasterPlan-20261013.md) |
+| `1.7迁移计划-20261013.md` | [1.7-Migration-Plan-20261013.md](docs/plans/1.7-Migration-Plan-20261013.md) |
+| `数学核心NET10优化计划-20261013.md` | [MathCore-NET10-Optimization-Plan-20261013.md](docs/plans/MathCore-NET10-Optimization-Plan-20261013.md) |
+| `项目现代化总纲-20261013.md` | [Project-Modernization-MasterPlan-20261013.md](docs/plans/Project-Modernization-MasterPlan-20261013.md) |
 | `Source/TopologyLab/算法与推演.md` | [Algorithms-and-Derivations.md](Source/TopologyLab/Algorithms-and-Derivations.md) |
 | `Source/已弃置/PFViewTiles-近档分格-20261010.cs` | [PFViewTiles-NearTierTiling-20261010.cs](Source/Deprecated/PFViewTiles-NearTierTiling-20261010.cs) |
-| `1.6时代MD文档/MJ移植融合优化计划-20260926.md` | [MJ-Port-Integration-Optimization-Plan-20260926.md](Docs-1.6/MJ-Port-Integration-Optimization-Plan-20260926.md) |
-| `1.6时代MD文档/PFView与视觉-修缮方案-20261002.md` | [PFView-and-Visuals-Remediation-Plan-20261002.md](Docs-1.6/PFView-and-Visuals-Remediation-Plan-20261002.md) |
-| `1.6时代MD文档/代码审查-20260912-38a5b59.md` | [Code-Review-20260912-38a5b59.md](Docs-1.6/Code-Review-20260912-38a5b59.md) |
-| `1.6时代MD文档/审查修复计划2026-09-14.md` | [Review-Remediation-Plan-20260914.md](Docs-1.6/Review-Remediation-Plan-20260914.md) |
-| `1.6时代MD文档/性能优化待办2026-09-09.md` | [Performance-Optimization-Todo-20260909.md](Docs-1.6/Performance-Optimization-Todo-20260909.md) |
-| `1.6时代MD文档/性能待办-主线程停顿-20261001.md` | [Performance-Todo-MainThread-Stalls-20261001.md](Docs-1.6/Performance-Todo-MainThread-Stalls-20261001.md) |
-| `1.6时代MD文档/最终计划-20260926.md` | [Final-Plan-20260926.md](Docs-1.6/Final-Plan-20260926.md) |
-| `1.6时代MD文档/玩家向-先驱框架Lite总览-20261006.md` | [Player-Guide-PioneerFrameworkLite-Overview-20261006.md](Docs-1.6/Player-Guide-PioneerFrameworkLite-Overview-20261006.md) |
-| `1.6时代MD文档/航天器地面建设与发射流程设计v1.md` | [Spacecraft-Ground-Construction-and-Launch-Flow-v1.md](Docs-1.6/Spacecraft-Ground-Construction-and-Launch-Flow-v1.md) |
-| `1.6时代MD文档/视觉与玩家交互-现状与开工-20261012.md` | [Visuals-and-Player-Interaction-Status-20261012.md](Docs-1.6/Visuals-and-Player-Interaction-Status-20261012.md) |
-| `DesignNotes/NPC-AI-策划骨架-20261009.md` | [NPC-AI-Design-Skeleton-20261009.md](DesignNotes/NPC-AI-Design-Skeleton-20261009.md) |
-| `DesignNotes/【RUSH】后端补完计划202611021903.md` | [RUSH-Backend-Completion-Plan-202611021903.md](DesignNotes/RUSH-Backend-Completion-Plan-202611021903.md) |
-| `DesignNotes/【RUSH】性能优化计划202611021857.md` | [RUSH-Performance-Optimization-Plan-202611021857.md](DesignNotes/RUSH-Performance-Optimization-Plan-202611021857.md) |
-| `DesignNotes/多part优化计划-20261018.md` | [MultiPart-Optimization-Plan-20261018.md](DesignNotes/MultiPart-Optimization-Plan-20261018.md) |
-| `DesignNotes/碰撞性能对照-20261019.md` | [Collision-Performance-Comparison-20261019.md](DesignNotes/Collision-Performance-Comparison-20261019.md) |
+| `1.6时代MD文档/MJ移植融合优化计划-20260926.md` | [MJ-Port-Integration-Optimization-Plan-20260926.md](docs/archive/1.6/MJ-Port-Integration-Optimization-Plan-20260926.md) |
+| `1.6时代MD文档/PFView与视觉-修缮方案-20261002.md` | [PFView-and-Visuals-Remediation-Plan-20261002.md](docs/archive/1.6/PFView-and-Visuals-Remediation-Plan-20261002.md) |
+| `1.6时代MD文档/代码审查-20260912-38a5b59.md` | [Code-Review-20260912-38a5b59.md](docs/archive/1.6/Code-Review-20260912-38a5b59.md) |
+| `1.6时代MD文档/审查修复计划2026-09-14.md` | [Review-Remediation-Plan-20260914.md](docs/archive/1.6/Review-Remediation-Plan-20260914.md) |
+| `1.6时代MD文档/性能优化待办2026-09-09.md` | [Performance-Optimization-Todo-20260909.md](docs/archive/1.6/Performance-Optimization-Todo-20260909.md) |
+| `1.6时代MD文档/性能待办-主线程停顿-20261001.md` | [Performance-Todo-MainThread-Stalls-20261001.md](docs/archive/1.6/Performance-Todo-MainThread-Stalls-20261001.md) |
+| `1.6时代MD文档/最终计划-20260926.md` | [Final-Plan-20260926.md](docs/archive/1.6/Final-Plan-20260926.md) |
+| `1.6时代MD文档/玩家向-先驱框架Lite总览-20261006.md` | [Player-Guide-PioneerFrameworkLite-Overview-20261006.md](docs/archive/1.6/Player-Guide-PioneerFrameworkLite-Overview-20261006.md) |
+| `1.6时代MD文档/航天器地面建设与发射流程设计v1.md` | [Spacecraft-Ground-Construction-and-Launch-Flow-v1.md](docs/archive/1.6/Spacecraft-Ground-Construction-and-Launch-Flow-v1.md) |
+| `1.6时代MD文档/视觉与玩家交互-现状与开工-20261012.md` | [Visuals-and-Player-Interaction-Status-20261012.md](docs/archive/1.6/Visuals-and-Player-Interaction-Status-20261012.md) |
+| `DesignNotes/NPC-AI-策划骨架-20261009.md` | [NPC-AI-Design-Skeleton-20261009.md](docs/plans/NPC-AI-Design-Skeleton-20261009.md) |
+| `DesignNotes/【RUSH】后端补完计划202611021903.md` | [RUSH-Backend-Completion-Plan-202611021903.md](docs/plans/RUSH-Backend-Completion-Plan-202611021903.md) |
+| `DesignNotes/【RUSH】性能优化计划202611021857.md` | [RUSH-Performance-Optimization-Plan-202611021857.md](docs/plans/RUSH-Performance-Optimization-Plan-202611021857.md) |
+| `DesignNotes/多part优化计划-20261018.md` | [MultiPart-Optimization-Plan-20261018.md](docs/plans/MultiPart-Optimization-Plan-20261018.md) |
+| `DesignNotes/碰撞性能对照-20261019.md` | [Collision-Performance-Comparison-20261019.md](docs/plans/Collision-Performance-Comparison-20261019.md) |
 | `Source/PioneerFramework/DesignNotes/2026-08-21-发射入轨与存档完善归档.md` | [2026-08-21-Launch-Orbit-and-Save-Archive.md](Source/PioneerFramework/DesignNotes/2026-08-21-Launch-Orbit-and-Save-Archive.md) |
 | `Source/PioneerFramework/DesignNotes/LA-14实施计划.md` | [LA-14-Implementation-Plan.md](Source/PioneerFramework/DesignNotes/LA-14-Implementation-Plan.md) |
 | `Source/PioneerFramework/DesignNotes/Lite规划-20260808.md` | [Lite-Roadmap-20260808.md](Source/PioneerFramework/DesignNotes/Lite-Roadmap-20260808.md) |
@@ -98,7 +98,7 @@
 ## 已去重归档（13 项）
 
 `PF-FullEdition-Staging/Source/PioneerFramework/DesignNotes/` 下原有的 13 份文档与主工程归档逐字节一致，已替换为指针索引：
-[PF-FullEdition-Staging/Source/PioneerFramework/DesignNotes/README.md](PF-FullEdition-Staging/Source/PioneerFramework/DesignNotes/README.md)。
+`archive/pf-full-edition-staging` (git tag)。
 
 ## 双格式共存说明
 
@@ -119,10 +119,10 @@ This index ensures legacy paths referenced in git history, upstream PRs, and `BA
 
 | Legacy Path | English Path |
 | --- | --- |
-| `PF完整版备料/Source/PioneerFramework/DesignNotes/已弃置/` | `PF-FullEdition-Staging/Source/PioneerFramework/DesignNotes/Deprecated/` |
-| `PF完整版备料/` | `PF-FullEdition-Staging/` |
-| `1.6时代MD文档/` | `Docs-1.6/` |
-| `1.7时代MD文档/` | `Docs-1.7/` |
+| `PF完整版备料/Source/PioneerFramework/DesignNotes/已弃置/` | `archive/pf-full-edition-staging` (git tag) |
+| `PF完整版备料/` | `archive/pf-full-edition-staging` (git tag; removed from working tree) |
+| `1.6时代MD文档/` | `docs/archive/1.6/` |
+| `1.7时代MD文档/` | `docs/guides/` |
 | `Source/PioneerFramework/DesignNotes/完整版归档_我们这是lite所以一般不用看/` | `Source/PioneerFramework/DesignNotes/FullEditionArchive/` |
 | `Source/PioneerFramework/DesignNotes/已弃置/` | `Source/PioneerFramework/DesignNotes/Deprecated/` |
 | `Source/已弃置/` | `Source/Deprecated/` |
@@ -131,26 +131,26 @@ This index ensures legacy paths referenced in git history, upstream PRs, and `BA
 
 | Legacy Path | English Path |
 | --- | --- |
-| `1.7迁移计划-20261013.md` | [1.7-Migration-Plan-20261013.md](1.7-Migration-Plan-20261013.md) |
-| `数学核心NET10优化计划-20261013.md` | [MathCore-NET10-Optimization-Plan-20261013.md](MathCore-NET10-Optimization-Plan-20261013.md) |
-| `项目现代化总纲-20261013.md` | [Project-Modernization-MasterPlan-20261013.md](Project-Modernization-MasterPlan-20261013.md) |
+| `1.7迁移计划-20261013.md` | [1.7-Migration-Plan-20261013.md](docs/plans/1.7-Migration-Plan-20261013.md) |
+| `数学核心NET10优化计划-20261013.md` | [MathCore-NET10-Optimization-Plan-20261013.md](docs/plans/MathCore-NET10-Optimization-Plan-20261013.md) |
+| `项目现代化总纲-20261013.md` | [Project-Modernization-MasterPlan-20261013.md](docs/plans/Project-Modernization-MasterPlan-20261013.md) |
 | `Source/TopologyLab/算法与推演.md` | [Algorithms-and-Derivations.md](Source/TopologyLab/Algorithms-and-Derivations.md) |
 | `Source/已弃置/PFViewTiles-近档分格-20261010.cs` | [PFViewTiles-NearTierTiling-20261010.cs](Source/Deprecated/PFViewTiles-NearTierTiling-20261010.cs) |
-| `1.6时代MD文档/MJ移植融合优化计划-20260926.md` | [MJ-Port-Integration-Optimization-Plan-20260926.md](Docs-1.6/MJ-Port-Integration-Optimization-Plan-20260926.md) |
-| `1.6时代MD文档/PFView与视觉-修缮方案-20261002.md` | [PFView-and-Visuals-Remediation-Plan-20261002.md](Docs-1.6/PFView-and-Visuals-Remediation-Plan-20261002.md) |
-| `1.6时代MD文档/代码审查-20260912-38a5b59.md` | [Code-Review-20260912-38a5b59.md](Docs-1.6/Code-Review-20260912-38a5b59.md) |
-| `1.6时代MD文档/审查修复计划2026-09-14.md` | [Review-Remediation-Plan-20260914.md](Docs-1.6/Review-Remediation-Plan-20260914.md) |
-| `1.6时代MD文档/性能优化待办2026-09-09.md` | [Performance-Optimization-Todo-20260909.md](Docs-1.6/Performance-Optimization-Todo-20260909.md) |
-| `1.6时代MD文档/性能待办-主线程停顿-20261001.md` | [Performance-Todo-MainThread-Stalls-20261001.md](Docs-1.6/Performance-Todo-MainThread-Stalls-20261001.md) |
-| `1.6时代MD文档/最终计划-20260926.md` | [Final-Plan-20260926.md](Docs-1.6/Final-Plan-20260926.md) |
-| `1.6时代MD文档/玩家向-先驱框架Lite总览-20261006.md` | [Player-Guide-PioneerFrameworkLite-Overview-20261006.md](Docs-1.6/Player-Guide-PioneerFrameworkLite-Overview-20261006.md) |
-| `1.6时代MD文档/航天器地面建设与发射流程设计v1.md` | [Spacecraft-Ground-Construction-and-Launch-Flow-v1.md](Docs-1.6/Spacecraft-Ground-Construction-and-Launch-Flow-v1.md) |
-| `1.6时代MD文档/视觉与玩家交互-现状与开工-20261012.md` | [Visuals-and-Player-Interaction-Status-20261012.md](Docs-1.6/Visuals-and-Player-Interaction-Status-20261012.md) |
-| `DesignNotes/NPC-AI-策划骨架-20261009.md` | [NPC-AI-Design-Skeleton-20261009.md](DesignNotes/NPC-AI-Design-Skeleton-20261009.md) |
-| `DesignNotes/【RUSH】后端补完计划202611021903.md` | [RUSH-Backend-Completion-Plan-202611021903.md](DesignNotes/RUSH-Backend-Completion-Plan-202611021903.md) |
-| `DesignNotes/【RUSH】性能优化计划202611021857.md` | [RUSH-Performance-Optimization-Plan-202611021857.md](DesignNotes/RUSH-Performance-Optimization-Plan-202611021857.md) |
-| `DesignNotes/多part优化计划-20261018.md` | [MultiPart-Optimization-Plan-20261018.md](DesignNotes/MultiPart-Optimization-Plan-20261018.md) |
-| `DesignNotes/碰撞性能对照-20261019.md` | [Collision-Performance-Comparison-20261019.md](DesignNotes/Collision-Performance-Comparison-20261019.md) |
+| `1.6时代MD文档/MJ移植融合优化计划-20260926.md` | [MJ-Port-Integration-Optimization-Plan-20260926.md](docs/archive/1.6/MJ-Port-Integration-Optimization-Plan-20260926.md) |
+| `1.6时代MD文档/PFView与视觉-修缮方案-20261002.md` | [PFView-and-Visuals-Remediation-Plan-20261002.md](docs/archive/1.6/PFView-and-Visuals-Remediation-Plan-20261002.md) |
+| `1.6时代MD文档/代码审查-20260912-38a5b59.md` | [Code-Review-20260912-38a5b59.md](docs/archive/1.6/Code-Review-20260912-38a5b59.md) |
+| `1.6时代MD文档/审查修复计划2026-09-14.md` | [Review-Remediation-Plan-20260914.md](docs/archive/1.6/Review-Remediation-Plan-20260914.md) |
+| `1.6时代MD文档/性能优化待办2026-09-09.md` | [Performance-Optimization-Todo-20260909.md](docs/archive/1.6/Performance-Optimization-Todo-20260909.md) |
+| `1.6时代MD文档/性能待办-主线程停顿-20261001.md` | [Performance-Todo-MainThread-Stalls-20261001.md](docs/archive/1.6/Performance-Todo-MainThread-Stalls-20261001.md) |
+| `1.6时代MD文档/最终计划-20260926.md` | [Final-Plan-20260926.md](docs/archive/1.6/Final-Plan-20260926.md) |
+| `1.6时代MD文档/玩家向-先驱框架Lite总览-20261006.md` | [Player-Guide-PioneerFrameworkLite-Overview-20261006.md](docs/archive/1.6/Player-Guide-PioneerFrameworkLite-Overview-20261006.md) |
+| `1.6时代MD文档/航天器地面建设与发射流程设计v1.md` | [Spacecraft-Ground-Construction-and-Launch-Flow-v1.md](docs/archive/1.6/Spacecraft-Ground-Construction-and-Launch-Flow-v1.md) |
+| `1.6时代MD文档/视觉与玩家交互-现状与开工-20261012.md` | [Visuals-and-Player-Interaction-Status-20261012.md](docs/archive/1.6/Visuals-and-Player-Interaction-Status-20261012.md) |
+| `DesignNotes/NPC-AI-策划骨架-20261009.md` | [NPC-AI-Design-Skeleton-20261009.md](docs/plans/NPC-AI-Design-Skeleton-20261009.md) |
+| `DesignNotes/【RUSH】后端补完计划202611021903.md` | [RUSH-Backend-Completion-Plan-202611021903.md](docs/plans/RUSH-Backend-Completion-Plan-202611021903.md) |
+| `DesignNotes/【RUSH】性能优化计划202611021857.md` | [RUSH-Performance-Optimization-Plan-202611021857.md](docs/plans/RUSH-Performance-Optimization-Plan-202611021857.md) |
+| `DesignNotes/多part优化计划-20261018.md` | [MultiPart-Optimization-Plan-20261018.md](docs/plans/MultiPart-Optimization-Plan-20261018.md) |
+| `DesignNotes/碰撞性能对照-20261019.md` | [Collision-Performance-Comparison-20261019.md](docs/plans/Collision-Performance-Comparison-20261019.md) |
 | `Source/PioneerFramework/DesignNotes/2026-08-21-发射入轨与存档完善归档.md` | [2026-08-21-Launch-Orbit-and-Save-Archive.md](Source/PioneerFramework/DesignNotes/2026-08-21-Launch-Orbit-and-Save-Archive.md) |
 | `Source/PioneerFramework/DesignNotes/LA-14实施计划.md` | [LA-14-Implementation-Plan.md](Source/PioneerFramework/DesignNotes/LA-14-Implementation-Plan.md) |
 | `Source/PioneerFramework/DesignNotes/Lite规划-20260808.md` | [Lite-Roadmap-20260808.md](Source/PioneerFramework/DesignNotes/Lite-Roadmap-20260808.md) |
@@ -208,7 +208,7 @@ This index ensures legacy paths referenced in git history, upstream PRs, and `BA
 ## Deduplicated Archives (13)
 
 The 13 documents previously duplicated under `PF-FullEdition-Staging/Source/PioneerFramework/DesignNotes/` were byte-for-byte identical to the canonical copies under `Source/PioneerFramework/DesignNotes/` and have been replaced by a pointer index:
-[PF-FullEdition-Staging/Source/PioneerFramework/DesignNotes/README.md](PF-FullEdition-Staging/Source/PioneerFramework/DesignNotes/README.md).
+`archive/pf-full-edition-staging` (git tag).
 
 ## Dual-Format Coexistence
 

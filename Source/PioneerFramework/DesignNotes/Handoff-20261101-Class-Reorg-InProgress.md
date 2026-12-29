@@ -662,8 +662,8 @@ ship participant、2PC 副本、字段契约、提交回写整条删除。** 动
 - `celestialShipStepFaulted` 不落盘；读档后清零，可能从半更新状态继续（fault 是 bug 路径，已登记）。
 - `PublicationConflict` 仍是“Abort 天体区间”，未做命令排队；船不受影响（失败发生在船之前）。
 - 游戏内冒烟 / 一键验收待跑。
-- **当前性能计划**：`DesignNotes/RUSH-Performance-Optimization-Plan-202611021857.md`（本 §14 是 B 的落地记录；旧 `MultiPart-Optimization-Plan-20261018.md` 只管多 part）。
-- **后端补完计划**：`DesignNotes/RUSH-Backend-Completion-Plan-202611021903.md`（多组抛级/径向安装 + 行星系进出/行星际/星际；用户已收回代码权限，仅计划）。
+- **当前性能计划**：`docs/plans/RUSH-Performance-Optimization-Plan-202611021857.md`（本 §14 是 B 的落地记录；旧 `MultiPart-Optimization-Plan-20261018.md` 只管多 part）。
+- **后端补完计划**：`docs/plans/RUSH-Backend-Completion-Plan-202611021903.md`（多组抛级/径向安装 + 行星系进出/行星际/星际；用户已收回代码权限，仅计划）。
 
 ---
 
@@ -1329,5 +1329,5 @@ ship participant, 2PC copies, field contracts, and commit writebacks deleted who
 - `celestialShipStepFaulted` is not persisted; cleared on save load, so loading may continue from half-updated state (fault is a bug path, logged).
 - `PublicationConflict` is still "Abort celestial interval", no command queueing yet; ships unaffected (failure happens before ships run).
 - In-game smoke test / one-click acceptance pending.
-- **Current performance plan**: `DesignNotes/RUSH-Performance-Optimization-Plan-202611021857.md` (this §14 records B landing; old `MultiPart-Optimization-Plan-20261018.md` covers multi-part only).
-- **Backend completion plan**: `DesignNotes/RUSH-Backend-Completion-Plan-202611021903.md` (multi-group staging/radial attach + planetary entry/exit/interplanetary/interstellar; user revoked code permission, plan only).
+- **Current performance plan**: `docs/plans/RUSH-Performance-Optimization-Plan-202611021857.md` (this §14 records B landing; old `MultiPart-Optimization-Plan-20261018.md` covers multi-part only).
+- **Backend completion plan**: `docs/plans/RUSH-Backend-Completion-Plan-202611021903.md` (multi-group staging/radial attach + planetary entry/exit/interplanetary/interstellar; user revoked code permission, plan only).

@@ -366,7 +366,6 @@
 | 源码根 | `Source/PioneerFramework/` | Base/Combat/Ships3D/SpatialIndexing/PFView/MapGeneration/WorldGenStep 等模块 |
 | 运行时资产 | `1.6/` | Defs/AssetBundles/Textures/Patches |
 | Shader 工具 | `Shaders/` + `Tools/PFViewShaderBundle/` | Toon/Outline shader（Toon 未打入 AssetBundle，运行时不可达） |
->>>>>>> 0fe8dfff914de5317379bade80f5be93ec038947
 
 ---
 

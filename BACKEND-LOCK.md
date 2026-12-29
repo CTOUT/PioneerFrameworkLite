@@ -20,12 +20,12 @@
 
 **这段代码是否影响物理步、时间基或状态提交** —— 是，就是后端。
 
-- `Source/PioneerFramework/Base/**`（`Base/Game` 的步进宿主与时间基、`Base/Core` 的实体/部件状态、`Base/Orbital` 的轨道/燃烧/气动）
-- `Source/PioneerFramework/Components/**`、`Combat/**`、`Launch/**`、`GroundAssembly/**`、`Landing/**`
-- `Source/PioneerFramework/Celestial/Adapters/Physics/**`
+- `Source/PioneerFramework/PhysicsEngine/**`（步进宿主与时间基、实体/部件状态、轨道/燃烧/气动/制导）
+- `Source/PioneerFramework/Gameplay/Combat/**`、`Gameplay/Launch/**`、`Gameplay/Landing/**`、`Gameplay/GroundAssembly/**`
+- `Source/PioneerFramework/World/Celestial/Adapters/Physics/**`
 - `1.7/Assemblies/**`（交付 DLL）
 
-表现层（不受锁约束）：`PFView/**`、`1.7/Shaders`、`1.7/Textures`、其余 `Celestial/**` 的表现面。
+表现层（不受锁约束）：`Presentation/PFView/**`、`1.7/Shaders`、`1.7/Textures`、其余 `World/Celestial/**` 的表现面。
 
 **拿不准算不算后端 ⇒ 一律按后端处理。停下，问。不许猜，不许"我判断不属于"。**
 
@@ -125,12 +125,12 @@ Not "edit first and report later," not "try changing just one line," not "I'll a
 
 **Does this code affect the physics step, timebase, or state commit?** — If yes, it is backend.
 
-- `Source/PioneerFramework/Base/**` (step host and timebase in `Base/Game`, entity/part state in `Base/Core`, orbits/burns/aerodynamics in `Base/Orbital`)
-- `Source/PioneerFramework/Components/**`, `Combat/**`, `Launch/**`, `GroundAssembly/**`, `Landing/**`
-- `Source/PioneerFramework/Celestial/Adapters/Physics/**`
+- `Source/PioneerFramework/PhysicsEngine/**` (step host and timebase, entity/part state, orbits/burns/aerodynamics/guidance)
+- `Source/PioneerFramework/Gameplay/Combat/**`, `Gameplay/Launch/**`, `Gameplay/Landing/**`, `Gameplay/GroundAssembly/**`
+- `Source/PioneerFramework/World/Celestial/Adapters/Physics/**`
 - `1.7/Assemblies/**` (deliverable DLL)
 
-Presentation layer (not subject to the lock): `PFView/**`, `1.7/Shaders`, `1.7/Textures`, and the presentation surface of the remaining `Celestial/**`.
+Presentation layer (not subject to the lock): `Presentation/PFView/**`, `1.7/Shaders`, `1.7/Textures`, and the presentation surface of the remaining `World/Celestial/**`.
 
 **Unsure whether it counts as backend ⇒ always treat it as backend. Stop and ask. Do not guess, and do not say "in my judgment it doesn't belong."**
 

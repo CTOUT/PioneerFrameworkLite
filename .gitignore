@@ -39,7 +39,8 @@ AGENTS.md
 
 # IDE / 工具生成
 .trae/
-/Docs
+.tmp-mcp/
+.tmp-*
 
 # Agent workspace / debug artifacts
 .zcode/

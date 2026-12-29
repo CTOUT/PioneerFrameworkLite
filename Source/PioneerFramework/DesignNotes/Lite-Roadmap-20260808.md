@@ -362,7 +362,6 @@ PioneerFrameworkLite/
 | 2026-08-12 | **burn 表现层 + 合冲量架构**：①储罐差值同步——burn 扣 mapComp 向量后储罐建筑本地逐 tick 追平（液面真实下降）；发现 **pocket map 隐藏状态下 Thing.CompTick 不可靠**，差值同步改由 SpaceGameComp（GameComponent）每 tick 驱动；②推进器 `IsBurning` + PostDraw 喷焰（SpaceMapComp.SetThrustersBurning 传播）；③**合冲量模式**：`SpaceEntityGroup.pendingImpulse` 累积器——burn/碰撞动量交换/爆炸/手动 ΔV 多来源顺序无关地累加，物理步首 `ApplyPendingImpulses` 统一施加并清零；并行物理区不再直接写 `CurrentOrbit.velocity`（消除多冲量顺序依赖 + 并行写隐患，为未来武器后坐冲量铺路） |
 | 2026-08-12 | **tick 基准统一 + 圆轨修复**：①executeTick 统一 physicsTick 基准（QueueManeuver/测试场景/ManeuverQueueWindow 显示），修复 Fast 档下"机动永不到期"（physicsTick 8x 偏移 vs TicksGame 正数错位）；②圆轨速度相位修复——SpaceGameComp 圆轨分支同步解析速度、ManeuverPlanner/OrbitTransferPlanner 用 `GetCircularVelocityAtTick`；③Pe/Ap 标记漂移修复（SpaceGroupVisualManager 圆轨分支改解析速度，消除虚假偏心率）；④Group 信息面板改固定屏幕左侧边栏 |
 | 2026-08-12 | **游戏内自动化测试 BurnArchitectureTest**：部署核热空间站 → 规划 ΔV=30 机动 → 状态机自动断言（推进器 IsBurning 生命周期 / pendingImpulse 清零 / remainingBurnDV 归零 / burn 冲量对账 / 储罐差值同步 burn 路径与外部扣减路径）——**7 断言全绿**；入口 = Debug 建筑 Gizmo「运行架构验证测试」，SpaceGameComp 每 tick 推进。遗留待办：空间站**建筑质量未计入 group 质量**（GetGroupMass 只算实体 Part + 工质，推进器 3000kg/储罐 300kg 未计入） |
->>>>>>> 932a33d (F1 dV 体系 + burn 架构调整：工质网络/推进器/dV 显示/burn 表现层/合冲量模式/圆轨修复/自动化测试)
 
 ---
 

@@ -189,7 +189,7 @@ public class BoardingUnit : IExposable
 ## 9. 碰撞拦截（CombatManager 分支）
 
 - 跳帮单位 `IsCollidable = true` → 进 CombatGrid（`SyncAllShipsToGrid`）→ 射弹可命中（被拦截是玩法张力）。
-- [CheckShipCollisions](../Combat/CombatManager.cs) 碰撞分派处加**识别分支**：一方是 BoardingManager 注册的单位且 `vRel < 接舷阈值` → 转降落判定（不弹飞、不爆炸）；高速 → 正常爆炸。
+- [CheckShipCollisions](../Gameplay/Combat/CombatManager.cs) 碰撞分派处加**识别分支**：一方是 BoardingManager 注册的单位且 `vRel < 接舷阈值` → 转降落判定（不弹飞、不爆炸）；高速 → 正常爆炸。
 - 单兵命中盒：小型（比视觉略大，避免"永远擦过"无敌）+ 少量 HP（炮火可擦伤）。
 
 ## 10. 穿梭机生命周期（Map Thing ⇄ 3D 实体二象性）
@@ -209,7 +209,7 @@ public class BoardingUnit : IExposable
 停泊态（目标 Map，持久）——ShuttleId 贯穿，撤离时用它再起飞
 ```
 
-- **采用"飞行态临时实体"而非"3D 实体常驻休眠"**。关键依据：物理积分循环 `Parallel.ForEach(groups.Values)` **只检查 `IsMovable`、不检查 `IsActive`**（[SpaceGameComp.cs](../Base/Game/SpaceGameComp.cs)）——"停泊休眠"会让穿梭机 group 继续被积分，必须 `IsMovable=false` 才能跳过，且停泊态还得另做表示物。临时实体方案：停泊态 = 原生 Thing（序列化/渲染/交互全免费），飞行态 = BoardingUnit 承载 3D 状态快照（载入后重建），穿梭机数量稀少，临时创建 GC 成本可忽略。
+- **采用"飞行态临时实体"而非"3D 实体常驻休眠"**。关键依据：物理积分循环 `Parallel.ForEach(groups.Values)` **只检查 `IsMovable`、不检查 `IsActive`**（[SpaceGameComp.cs](../PhysicsEngine/Step/SpaceGameComp.cs)）——"停泊休眠"会让穿梭机 group 继续被积分，必须 `IsMovable=false` 才能跳过，且停泊态还得另做表示物。临时实体方案：停泊态 = 原生 Thing（序列化/渲染/交互全免费），飞行态 = BoardingUnit 承载 3D 状态快照（载入后重建），穿梭机数量稀少，临时创建 GC 成本可忽略。
 - **序列化分工**：停泊态靠 Thing 原生序列化；飞行态靠 BoardingManager 序列化 `BoardingUnit`（完整 3D 状态快照 + 乘客引用 + 落点 + 目标），载入后重建临时实体。
 
 ## 11. 坐标映射
@@ -446,7 +446,7 @@ Intercepted by gunfire mid-flight              → destroyed (solo dies / shuttl
 ## 9. Collision Interception (CombatManager Branch)
 
 - Boarding units have `IsCollidable = true` → enter CombatGrid (`SyncAllShipsToGrid`) → projectiles can hit them (interception is gameplay tension).
-- [CheckShipCollisions](../Combat/CombatManager.cs) collision dispatch adds an **identification branch**: if one side is a unit registered in BoardingManager and `vRel < dockingThreshold` → route to landing check (no bounce, no explosion); high speed → normal explosion.
+- [CheckShipCollisions](../Gameplay/Combat/CombatManager.cs) collision dispatch adds an **identification branch**: if one side is a unit registered in BoardingManager and `vRel < dockingThreshold` → route to landing check (no bounce, no explosion); high speed → normal explosion.
 - Solo hitbox: small (slightly larger than visual to avoid "always grazed past" invulnerability) + low HP (gunfire can graze/kill).
 
 ## 10. Shuttle Lifecycle (Map Thing ⇄ 3D Entity Duality)
@@ -466,7 +466,7 @@ Parked state (persistent)           Flight state (temporary)
 Parked state (target Map, persistent) — ShuttleId persists for relaunch on extraction
 ```
 
-- **Uses "temporary flight-state entity" instead of "persistent dormant 3D entity"**. Key reason: physics integration loop `Parallel.ForEach(groups.Values)` **only checks `IsMovable`, not `IsActive`** ([SpaceGameComp.cs](../Base/Game/SpaceGameComp.cs)) — a "dormant parked" shuttle group would keep getting integrated unless `IsMovable=false`, and would still need a separate parked representation. Temporary entity approach: parked state = native Thing (serialization/rendering/interaction all free); flight state = BoardingUnit carries 3D state snapshot (reconstructed on load); shuttles are few, so temporary creation GC cost is negligible.
+- **Uses "temporary flight-state entity" instead of "persistent dormant 3D entity"**. Key reason: physics integration loop `Parallel.ForEach(groups.Values)` **only checks `IsMovable`, not `IsActive`** ([SpaceGameComp.cs](../PhysicsEngine/Step/SpaceGameComp.cs)) — a "dormant parked" shuttle group would keep getting integrated unless `IsMovable=false`, and would still need a separate parked representation. Temporary entity approach: parked state = native Thing (serialization/rendering/interaction all free); flight state = BoardingUnit carries 3D state snapshot (reconstructed on load); shuttles are few, so temporary creation GC cost is negligible.
 - **Serialization split**: parked state relies on native Thing serialization; flight state relies on BoardingManager serializing `BoardingUnit` (full 3D state snapshot + passenger references + landing point + target), reconstructing the temporary entity on load.
 
 ## 11. Coordinate Mapping

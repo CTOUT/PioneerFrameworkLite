@@ -6,8 +6,9 @@ alwaysApply: true
 > [English Translation](#english-translation)
 
 // ⛔【NOSTEPANYMORE】后端 = 物理步 / 时间基 / 状态提交所在的代码：
-//   Source/PioneerFramework/{Base,Components,Combat,Launch,GroundAssembly,Landing}/**
-//   + Celestial/Adapters/Physics/** + 1.7/Assemblies/**
+//   Source/PioneerFramework/PhysicsEngine/**
+//   + Gameplay/{Combat,Launch,Landing,GroundAssembly}/**
+//   + World/Celestial/Adapters/Physics/** + 1.7/Assemblies/**
 //
 // 你要动后端 ⇒ 立刻停止一切写操作，输出【NOSTEPANYMORE】，贴：
 //   「我准备修改后端文件 <路径>，这需要后端负责人授权，请确认是否要我改。」
@@ -23,8 +24,9 @@ alwaysApply: true
 
 ```text
 // ⛔【NOSTEPANYMORE】Backend = code where physics step / timebase / state commit reside:
-//   Source/PioneerFramework/{Base,Components,Combat,Launch,GroundAssembly,Landing}/**
-//   + Celestial/Adapters/Physics/** + 1.7/Assemblies/**
+//   Source/PioneerFramework/PhysicsEngine/**
+//   + Gameplay/{Combat,Launch,Landing,GroundAssembly}/**
+//   + World/Celestial/Adapters/Physics/** + 1.7/Assemblies/**
 //
 // If you need to touch the backend ⇒ immediately stop all write operations, output 【NOSTEPANYMORE】, and paste:
 //   "I am about to modify backend file <path>. This requires backend owner authorization. Please confirm whether you want me to change it."

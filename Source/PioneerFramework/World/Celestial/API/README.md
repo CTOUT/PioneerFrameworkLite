@@ -26,7 +26,7 @@ XML 定义天然天体参数及显式 comp 能力。一个 Def 可以产生固�
 
 可复用的荒芜、温带、温室、冰封、气态巨行星和冰巨行星模板见 [通用行星种类](PlanetKinds.md)。这些模板不改变默认地月系。
 
-查看 [独立样例](../../../../Examples/CelestialCompSample/README.md) 和 `1.7/Defs/CelestialBodies/CelestialBodies_SolarSystem.xml`。
+查看 [独立样例](../../../../../Examples/CelestialCompSample/README.md) 和 `1.7/Defs/CelestialBodies/CelestialBodies_SolarSystem.xml`。
 
 ```xml
 <li Class="PioneerFramework.Celestial.CompProperties_SphericalBody">
@@ -130,7 +130,7 @@ Provider diagnostics 公开 Ready/Unavailable/Restoring/Faulted 和结构化 Err
 
 主地表绑定 Scenario 明确的 surfaceLayer 字段及原生根层调用；按 WorldGrid/Game/World 精确定位生成会话。额外 Scenario 部件复用根 Def 不能取得根身份。地表构造头在原生 InitializeLayer 和世界绘制层构造前可用；恢复先读取头，再进入原生层恢复。必需 Harmony 目标和实际安装结果均预检，失败明确报告，保留原始生成异常。
 
-Creation 在创建流程生成；OnDemand 需显式 RequestSurface。地图另经 RequestMap 的 Inspect/Settle/Land/Generate 行为请求。地址包含实例、层、tile 及可选 MapParent 身份。同一 Def 的多实例、多地图独立保存。查询与 Inspect 不触发生成。新建地图从有效的 ICelestialMapGenerationCapability 获取冻结的 LocalMapGenerationSpec，排队执行前和完成时再次核对能力和原生层对象身份，停用组件的历史配置不能授权新生成。已知对象缺失/替换返回身份错误；仅明确退役允许新的明确请求创建替代对象。地图、WorldObject、飞船、运输、巨构与扩展引用会阻止框架移除，主地表不能移除。天然配方、用途配方、原生候选、扩展注册和地图失败诊断见 [本地地图生成 API](../../MapGeneration/API/README.md)。
+Creation 在创建流程生成；OnDemand 需显式 RequestSurface。地图另经 RequestMap 的 Inspect/Settle/Land/Generate 行为请求。地址包含实例、层、tile 及可选 MapParent 身份。同一 Def 的多实例、多地图独立保存。查询与 Inspect 不触发生成。新建地图从有效的 ICelestialMapGenerationCapability 获取冻结的 LocalMapGenerationSpec，排队执行前和完成时再次核对能力和原生层对象身份，停用组件的历史配置不能授权新生成。已知对象缺失/替换返回身份错误；仅明确退役允许新的明确请求创建替代对象。地图、WorldObject、飞船、运输、巨构与扩展引用会阻止框架移除，主地表不能移除。天然配方、用途配方、原生候选、扩展注册和地图失败诊断见 [本地地图生成 API](../../../MapGeneration/API/README.md)。
 
 地图生成失败会回收半成品：原生在内容与收尾之前已把 Map 注册进 `Game.Maps`，失败结算先 best-effort 移除本次会话注册的那张 Map（不触碰其他地图），再把失败写入站点记录。因此站点保留 `Failure` 与失败 Generation 而 `MapId` 为空，父对象保留，同地址后续请求继续以 `MapGenerationIncomplete` 拒绝，保存重载后仍为失败身份。移除失败不掩盖原始异常：清理诊断追加在原始失败之后，记录保留当时已知的 `MapId`。
 
@@ -142,7 +142,7 @@ Creation 在创建流程生成；OnDemand 需显式 RequestSurface。地图另�
 
 内建球面 subdivisions 只允许 0～10，原生半径与物理半径分开保存。此上限是资源保护，10000 天体是受控台架规模，均不构成 FPS 或高细分生成性能承诺。更大地表需自有能力和明确适配。父子关系及初始化引用的移除检查仍扫描目录，不承诺常数时间。本轮保留原数值判据、浮点归约顺序与物理算法。
 
-地图生成的边界与取舍见 [本地地图生成 API](../../MapGeneration/API/README.md) 的「已知限制与有意取舍」一节：P2-2/P2-4/P2-6/P2-7 已在 2026-11-06 第二批修复后写明新边界（原生步骤语义阶段重排与用途派生种子、profile diversity 与显式初始输入必须字节一致、记录 v2 的 `RecipeHash` 改为对冻结配方字符串取 SHA-256、站点在父对象换 tile 后的同站点迁移判据）；启动契约预检范围、嵌套生成单例保护与宿主线程请求要求仍按原边界保留。
+地图生成的边界与取舍见 [本地地图生成 API](../../../MapGeneration/API/README.md) 的「已知限制与有意取舍」一节：P2-2/P2-4/P2-6/P2-7 已在 2026-11-06 第二批修复后写明新边界（原生步骤语义阶段重排与用途派生种子、profile diversity 与显式初始输入必须字节一致、记录 v2 的 `RecipeHash` 改为对冻结配方字符串取 SHA-256、站点在父对象换 tile 后的同站点迁移判据）；启动契约预检范围、嵌套生成单例保护与宿主线程请求要求仍按原边界保留。
 
 ## 存档与版本
 
@@ -196,7 +196,7 @@ Deferred callbacks revalidate session, instance identity, and the corresponding 
 
 Reusable templates for barren, temperate, greenhouse, frozen, gas giant, and ice giant planets are documented in [Generic Planet Kinds](PlanetKinds.md). These templates do not alter the default Earth-Moon system.
 
-See [Standalone Sample](../../../../Examples/CelestialCompSample/README.md) and `1.7/Defs/CelestialBodies/CelestialBodies_SolarSystem.xml`.
+See [Standalone Sample](../../../../../Examples/CelestialCompSample/README.md) and `1.7/Defs/CelestialBodies/CelestialBodies_SolarSystem.xml`.
 
 ```xml
 <li Class="PioneerFramework.Celestial.CompProperties_SphericalBody">
@@ -300,7 +300,7 @@ Errors use an extensible stable `Code` as identity, with `Category` and `RetryDi
 
 The primary surface binds to `Scenario`'s explicit `surfaceLayer` field and native root-layer calls; generation sessions are located accurately by `WorldGrid`/`Game`/`World`. Extra `Scenario` parts reusing the root Def cannot claim root identity. The surface construction header is available before native `InitializeLayer` and world draw-layer construction; restore reads the header before entering native layer restore. Required Harmony targets and actual installation results are both preflighted, reporting failures explicitly while preserving original generation exceptions.
 
-`Creation` surfaces generate during creation; `OnDemand` requires explicit `RequestSurface`. Maps are requested separately via `RequestMap` (`Inspect`/`Settle`/`Land`/`Generate`). Addresses include instance, layer, tile, and optional `MapParent` identity. Multiple instances and maps from the same Def persist independently. Queries and `Inspect` never trigger generation. New maps fetch their frozen `LocalMapGenerationSpec` from a valid `ICelestialMapGenerationCapability`, rechecking capability and native layer object identity both before queued execution and upon completion; historical configs of disabled components cannot authorize new generation. Missing/replaced known objects return identity errors; only explicit retirement allows a new explicit request to create a replacement. Maps, `WorldObject`s, ships, transports, megastructures, and extension references block framework removal, and the primary surface cannot be removed. Natural recipes, purpose recipes, native candidates, extension registration, and map failure diagnostics are documented in [Local Map Generation API](../../MapGeneration/API/README.md).
+`Creation` surfaces generate during creation; `OnDemand` requires explicit `RequestSurface`. Maps are requested separately via `RequestMap` (`Inspect`/`Settle`/`Land`/`Generate`). Addresses include instance, layer, tile, and optional `MapParent` identity. Multiple instances and maps from the same Def persist independently. Queries and `Inspect` never trigger generation. New maps fetch their frozen `LocalMapGenerationSpec` from a valid `ICelestialMapGenerationCapability`, rechecking capability and native layer object identity both before queued execution and upon completion; historical configs of disabled components cannot authorize new generation. Missing/replaced known objects return identity errors; only explicit retirement allows a new explicit request to create a replacement. Maps, `WorldObject`s, ships, transports, megastructures, and extension references block framework removal, and the primary surface cannot be removed. Natural recipes, purpose recipes, native candidates, extension registration, and map failure diagnostics are documented in [Local Map Generation API](../../../MapGeneration/API/README.md).
 
 Map generation failures reclaim half-built maps: native code has already registered the `Map` into `Game.Maps` before content and post-init, so failure settlement first performs a best-effort removal of the `Map` registered by this session (without touching other maps) and then writes the failure into the site record. The site therefore keeps `Failure` and the failed `Generation` with an empty `MapId`, the parent object stays, subsequent requests at the same address keep rejecting with `MapGenerationIncomplete`, and save/reload preserves the failed identity. Removal failure does not mask the original exception: cleanup diagnostics append after the original failure and the record preserves the `MapId` known at the time.
 
@@ -312,7 +312,7 @@ Deletion notifications from native `WorldGrid` retire the associated non-primary
 
 Built-in spherical `subdivisions` allows only 0–10, and native radius is stored separately from physical radius. This cap is a resource guard; 10,000 bodies is a controlled bench scale, and neither constitutes a promise of FPS or high-subdivision generation performance. Larger surfaces require custom capabilities and explicit adapters. Removal checks for parent-child relations and initialization references still scan the catalog with no constant-time guarantee. This release preserves original numerical criteria, floating-point reduction order, and physics algorithms.
 
-For map generation boundaries and trade-offs, see the "Known Limitations and Intentional Trade-offs" section of [Local Map Generation API](../../MapGeneration/API/README.md): P2-2/P2-4/P2-6/P2-7 were fixed in the 2026-11-06 batch 2 with updated boundaries (semantic-stage reordering and purpose-derived seeds for native steps, byte-for-byte equality required between profile `diversity` and explicit initial inputs, v2 record `RecipeHash` switched to SHA-256 of the frozen recipe string, and cross-tile same-site migration criteria after parent movement). Startup contract preflight scope, nested-generation singleton protection, and host-thread request preference remain as originally bounded.
+For map generation boundaries and trade-offs, see the "Known Limitations and Intentional Trade-offs" section of [Local Map Generation API](../../../MapGeneration/API/README.md): P2-2/P2-4/P2-6/P2-7 were fixed in the 2026-11-06 batch 2 with updated boundaries (semantic-stage reordering and purpose-derived seeds for native steps, byte-for-byte equality required between profile `diversity` and explicit initial inputs, v2 record `RecipeHash` switched to SHA-256 of the frozen recipe string, and cross-tile same-site migration criteria after parent movement). Startup contract preflight scope, nested-generation singleton protection, and host-thread request preference remain as originally bounded.
 
 ## Saves and Versioning
 

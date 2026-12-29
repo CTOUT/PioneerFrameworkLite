@@ -9,7 +9,7 @@ created_at: 2026-08-19
 
 > 创建日期：2026-08-19
 > 定位：M4-F2「Map 炮塔 → 3D 射弹」桥接的正式设计（对应 [TODO.md §F2](./TODO.md) 与 [PFL-ClosedLoop-Plan-20260810.md](./PFL-ClosedLoop-Plan-20260810.md) 的 P1-3 / P1-5 / P1-6）。
-> 参考实现：[SOS2but2D](../SOS2but2D/ShipTurret/CompTargetDesignator.cs)（定位机）+ [NeoTurretComp.cs](../SOS2but2D/ShipTurret/NeoTurretComp.cs)（炮塔锚点）。
+> 参考实现：`SOS2but2D`（定位机）+ `NeoTurretComp.cs`（炮塔锚点）。
 >
 > **状态标记**：⬜ 待办 ｜ 🔵 进行中 ｜ 🟡 待验证 ｜ ✅ 已完成 ｜ ⚪ 已废弃
 
@@ -17,7 +17,7 @@ created_at: 2026-08-19
 
 ## 1. 背景（Problem）
 
-PFL 的战斗链路完整（`CombatManager` 射弹 / 命中 / 提前量），但武器来源缺失：`groupWeapons` 是等待填充的空容器（[CombatManager.cs](../Combat/CombatManager.cs) 注释）。空间站对射是核心玩法，需要把 **Pocket Map 上的炮塔建筑** 与 **3D 射弹** 桥接起来。
+PFL 的战斗链路完整（`CombatManager` 射弹 / 命中 / 提前量），但武器来源缺失：`groupWeapons` 是等待填充的空容器（[CombatManager.cs](../Gameplay/Combat/CombatManager.cs) 注释）。空间站对射是核心玩法，需要把 **Pocket Map 上的炮塔建筑** 与 **3D 射弹** 桥接起来。
 
 SOS2but2D 的设计精髓：**索敌逻辑集中到「定位机」建筑一处，N 个炮塔共享同一套目标判定，炮塔只当发射锚点**。本设计照搬该架构，并针对 PFL 的 3D 轨道语境重构。
 
@@ -237,7 +237,7 @@ angle = Mathf.Atan2(localDir.x, localDir.z) * Mathf.Rad2Deg;
 
 > Created: 2026-08-19
 > Positioning: Formal design for the M4-F2 "Map turret → 3D projectile" bridge (corresponding to [TODO.md §F2](./TODO.md) and P1-3 / P1-5 / P1-6 of [PFL-ClosedLoop-Plan-20260810.md](./PFL-ClosedLoop-Plan-20260810.md)).
-> Reference implementations: [SOS2but2D](../SOS2but2D/ShipTurret/CompTargetDesignator.cs) (designator) + [NeoTurretComp.cs](../SOS2but2D/ShipTurret/NeoTurretComp.cs) (turret anchor).
+> Reference implementations: `SOS2but2D` (designator) + `NeoTurretComp.cs` (turret anchor).
 >
 > **Status markers**: ⬜ Todo ｜ 🔵 In Progress ｜ 🟡 Pending Verification ｜ ✅ Completed ｜ ⚪ Deprecated
 
@@ -245,7 +245,7 @@ angle = Mathf.Atan2(localDir.x, localDir.z) * Mathf.Rad2Deg;
 
 ## 1. Background (Problem)
 
-PFL's combat pipeline is complete (`CombatManager` projectiles / hits / lead), but weapon sources are missing: `groupWeapons` is an empty container waiting to be filled ([CombatManager.cs](../Combat/CombatManager.cs) comment). Space station duels are core gameplay, requiring a bridge between **turret buildings on Pocket Maps** and **3D projectiles**.
+PFL's combat pipeline is complete (`CombatManager` projectiles / hits / lead), but weapon sources are missing: `groupWeapons` is an empty container waiting to be filled ([CombatManager.cs](../Gameplay/Combat/CombatManager.cs) comment). Space station duels are core gameplay, requiring a bridge between **turret buildings on Pocket Maps** and **3D projectiles**.
 
 Core insight of SOS2but2D: **centralize targeting logic in a single "designator" building; N turrets share the same target evaluation, and turrets act only as firing anchors**. This design adopts that architecture and refactors it for PFL's 3D orbital context.
 
